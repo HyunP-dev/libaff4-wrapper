@@ -1,0 +1,19 @@
+[project]
+name = "libaff4"
+version = "0.1.0"
+description = "libaff4 python wrapper"
+readme = "README.md"
+authors = [
+    { name = "Hyun Park", email = "hyunp.dev@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.9.8,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.6",
+]
